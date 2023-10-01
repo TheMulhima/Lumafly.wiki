@@ -1,0 +1,3 @@
+- You can mark a mod as a custom build of the mod by right clicking the mod and clicking on "Register as not in modlinks" 
+- Pinning a not in modlinks mod ensures Lumafly will never automatically replace it. 
+- To test if you mod installs correctly, create a fork of [modlinks](https://github.com/hk-modding/modlinks) and in your fork add your mod's manifest in ModLinks.xml. Then open Lumafly and in the settings tab give Lumafly the link to the ModLinks.xml and reload Lumafly.
